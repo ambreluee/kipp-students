@@ -1,0 +1,366 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  indonesian,
+  10pt,
+  a4paper,
+]{article}
+\usepackage{xcolor}
+\usepackage[top=1.55cm,bottom=1.55cm,left=1.7cm,right=1.7cm]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\usepackage{setspace}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off,provide=*]{babel}
+\else
+\usepackage[bidi=default,shorthands=off,provide=*]{babel}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Daftar Isi}
+\else
+  \newcommand\contentsname{Daftar Isi}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{Daftar Gambar}
+\else
+  \newcommand\listfigurename{Daftar Gambar}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{Daftar Tabel}
+\else
+  \newcommand\listtablename{Daftar Tabel}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Gambar}
+\else
+  \newcommand\figurename{Gambar}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Tabel}
+\else
+  \newcommand\tablename{Tabel}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Daftar}
+\newcommand*\listoflistings{\listof{codelisting}{Daftar Daftar}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Dari Tugas Menjadi Kontribusi: C-L01 untuk Membantu Mahasiswa Belajar dan Menguji Pemahaman dengan AI},
+  pdfauthor={Winda Naila Nur Aisyah \textbar{} Tim 02},
+  pdflang={id},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Dari Tugas Menjadi Kontribusi: C-L01 untuk Membantu Mahasiswa
+Belajar dan Menguji Pemahaman dengan AI}
+\author{Winda Naila Nur Aisyah \textbar{} Tim 02}
+\date{Invalid Date}
+\begin{document}
+\maketitle
+
+
+\setstretch{1.03}
+\section{T --- Target: Karya akademik yang tetap berguna setelah
+UAS}\label{t-target-karya-akademik-yang-tetap-berguna-setelah-uas}
+
+Karya mahasiswa sering berhenti di penilaian dan tidak disusun untuk
+dipakai kembali. \textbf{KIPP Triune Academic Commons} mengajak
+mahasiswa mengubah hasil belajar menjadi sumber pengetahuan bersama:
+artefak yang dapat dipahami, dicoba, diperiksa, dan dikembangkan oleh
+mahasiswa lain.
+
+Kontribusi yang dibahas dalam paper ini adalah \textbf{C-L01: ``Mengukur
+Peningkatan Pemahaman Satu Konsep''}, sebuah \emph{case study} pada tema
+\emph{AI for Learning} yang dikembangkan bersama oleh Tim 01 dan Tim 02.
+Pengguna sasarannya ialah mahasiswa yang belum pernah mempelajari
+probabilitas dan statistika, tetapi perlu memahami probabilitas
+bersyarat dan Teorema Bayes dalam konteks nyata. Artefak ini menunjukkan
+bagaimana Knowledge, Skills, dan AI Prompts dapat dirangkai menjadi
+pengalaman belajar yang hasilnya diukur, bukan hanya diasumsikan
+berhasil.
+
+Paper ini membahas tiga lapis masalah: \textbf{masalah yang penting},
+yaitu orang salah membaca angka peluang dari tes atau sistem otomatis
+dan menerima jawaban chatbot begitu saja; \textbf{masalah akademik},
+yaitu tertukarnya P(A\textbar B) dengan P(B\textbar A) serta
+diabaikannya \emph{base rate}; dan \textbf{masalah kontribusi}, yaitu
+bagaimana membuktikan bahwa sebuah artefak belajar benar-benar
+meningkatkan pemahaman.
+
+\section{A --- Attention: Jawaban AI belum tentu berarti
+paham}\label{a-attention-jawaban-ai-belum-tentu-berarti-paham}
+
+Bayangkan seseorang memperoleh hasil tes kesehatan positif. Ia lalu
+menyimpulkan bahwa peluang dirinya benar-benar sakit sama dengan tingkat
+deteksi tes, misalnya 90\%. Kesimpulan itu belum tentu benar. Ia
+mencampuradukkan peluang hasil tes positif jika seseorang sakit dengan
+peluang seseorang sakit setelah hasil tesnya positif. Ia juga dapat
+mengabaikan \emph{base rate} dan kemungkinan \emph{false positive}.
+
+Mahasiswa juga dapat menerima angka dari chatbot tanpa memahami
+pertanyaan yang sebenarnya dijawab, sehingga merasa paham padahal belum
+mampu menjelaskan alasan atau menerapkannya pada kasus baru.
+
+Karena itu, C-L01 tidak menilai keberhasilan dari jawaban chatbot
+semata. Pengguna diminta mengerjakan pre-test, mengikuti proses belajar,
+lalu menyelesaikan post-test tanpa AI. Salah satu soal secara khusus
+menguji apakah pengguna dapat mengenali kekeliruan penalaran chatbot.
+
+\section{I --- Interest: C-L01 mengubah artefak menjadi alur belajar
+yang dapat
+diuji}\label{i-interest-c-l01-mengubah-artefak-menjadi-alur-belajar-yang-dapat-diuji}
+
+C-L01 mengikuti siklus PUDAL (\emph{Perceive, Understand, Decide, Act,
+Learn}): pre-test memperlihatkan miskonsepsi awal, Knowledge menjadi
+dasar, Skill mengarahkan pengguna membangun tabel 2×2 sendiri, P-L01
+(\emph{Socratic AI Tutor}) membantu lewat pertanyaan bertahap saat
+buntu, P-L02 memeriksa miskonsepsi, lalu post-test paralel dikerjakan
+tanpa AI.
+
+Tim mempertimbangkan tiga rute: belajar mandiri dengan tabel 2×2 (R1),
+bertanya langsung kepada chatbot umum (R2), dan menggabungkan Knowledge,
+Skill, Socratic AI Tutor, serta pemeriksaan pemahaman (R3). \textbf{R3
+dipilih sebagai rute utama, dengan perhitungan tabel 2×2 secara manual
+tetap wajib.} Rute ini dipilih karena memberi ruang bagi pengguna untuk
+berpikir dan memperoleh umpan balik tanpa menjadikan AI sebagai pemberi
+jawaban instan.
+
+\section{D --- Desire: Bukti awal menunjukkan peningkatan, sekaligus
+ruang
+perbaikan}\label{d-desire-bukti-awal-menunjukkan-peningkatan-sekaligus-ruang-perbaikan}
+
+Uji awal dilakukan pada 6 Desember 2026 kepada empat mahasiswa di luar
+Tim 01 dan Tim 02 yang belum pernah mempelajari probstat. Mereka
+menggunakan P-L01 v0.4 (\emph{Socratic AI Tutor}) pada Gemini versi web.
+Rata-rata skor meningkat dari \textbf{3/10 pada pre-test menjadi 7,5/10
+pada post-test}. Rata-rata \emph{normalized gain} tercatat
+\textbf{0,64}, dan seluruh peserta memperoleh gain setidaknya 0,5.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Indikator
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Hasil uji awal
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Makna
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Skor rata-rata & 3 → 7,5 dari 10 & Ada peningkatan skor setelah sesi
+belajar \\
+\emph{Normalized gain} & 0,64; 4/4 peserta ≥ 0,5 & Semua peserta
+menunjukkan peningkatan menurut ukuran ini \\
+Soal transfer S5 & Rata-rata post-test 1,5/2; 2/4 mendapat 2 & Sebagian
+peserta mampu menerapkan konsep pada konteks baru \\
+Mengenali kesalahan chatbot S4 & Rata-rata post-test 0,75/2; 0/4
+mendapat 2 & Kemampuan mengevaluasi jawaban AI masih lemah \\
+Seluruh kriteria keberhasilan & 2/4 peserta tercapai & Target belum
+tercapai secara menyeluruh \\
+\end{longtable}
+}
+
+Temuan tersebut memberi alasan untuk menggunakan C-L01, tetapi juga
+memperlihatkan bahwa peningkatan skor tidak otomatis berarti semua
+kompetensi sudah dikuasai. S4---mengenali kondisi probabilitas yang
+tertukar dan \emph{false positive} yang diabaikan chatbot---masih
+menjadi titik lemah. Catatan pengujian menyebut soal ini memerlukan
+waktu cukup lama bagi satu peserta, sementara peserta lain
+mengerjakannya seadanya agar soal lain kebagian waktu. Saat pilot Form A
+pada lima orang (P01--P05), soal yang sama juga sudah tercatat paling
+membingungkan, tetapi belum sempat direvisi sebelum sesi uji. Tindak
+lanjut yang direncanakan adalah menyediakan waktu post-test yang lebih
+memadai dan menambah latihan mengkritik jawaban AI sebelum post-test.
+
+Ini bukti awal, bukan klaim efektivitas umum: peserta hanya empat orang,
+temuan pilot belum ditindaklanjuti, dan Form A serta Form B setara
+tetapi tidak identik, sehingga perlu uji ulang dengan peserta lebih
+banyak.
+
+\section{A --- Action: Coba, periksa, lalu kembangkan
+bersama}\label{a-action-coba-periksa-lalu-kembangkan-bersama}
+
+C-L01 dapat dipakai sebagai contoh merancang belajar berbantuan AI yang
+tetap menjadikan pemahaman manusia sebagai tujuan. Pengembang berikutnya
+dapat memeriksa hasil dan memperbaiki bagian yang belum efektif,
+terutama latihan mengenali kesalahan chatbot.
+
+Yang diwariskan bukan jawaban tugas, melainkan prosedur, instrumen,
+rubrik, data anonim, dan evaluasi yang dapat ditinjau. Sebagai
+\emph{Leader/Case Study} Tim 02, kontribusi saya adalah memutuskan rute
+R3 bersama Rosianna (L/C Tim 01) pada 5 Desember 2026, menjadi penilai
+kedua jawaban peserta, memeriksa konsistensi angka hasil uji, ikut
+menyusun \emph{Learning Path} tema 01, serta mengoordinasikan review
+lintas tim untuk anggota Tim 02. Artefak masih berstatus draf dan
+menunggu review lintas tim sebelum dinyatakan final
+(\href{https://github.com/azral1962/kipp-triune-academic-commons/pull/61}{PR
+\#61}).
+
+\textbf{Mari gunakan dan kembangkan C-L01:} coba alur belajarnya,
+periksa apakah pengguna benar-benar dapat menjelaskan Teorema Bayes, dan
+sumbangkan perbaikan berdasarkan bukti. Dengan begitu, pekerjaan
+akademik tidak berhenti pada nilai UAS, tetapi menjadi kontribusi yang
+membantu orang lain belajar.
+
+\section{Daftar Pustaka}\label{daftar-pustaka}
+
+\begin{itemize}
+\tightlist
+\item
+  Flavell, J. H. (1979). Metacognition and cognitive monitoring: A new
+  area of cognitive--developmental inquiry. \emph{American Psychologist,
+  34}(10), 906--911. https://doi.org/10.1037/0003-066X.34.10.906
+\item
+  Hake, R. R. (1998). Interactive-engagement versus traditional methods:
+  A six-thousand-student survey of mechanics test data for introductory
+  physics courses. \emph{American Journal of Physics, 66}(1), 64--74.
+  https://doi.org/10.1119/1.18809
+\item
+  Roediger, H. L., \& Karpicke, J. D. (2006). Test-enhanced learning:
+  Taking memory tests improves long-term retention. \emph{Psychological
+  Science, 17}(3), 249--255.
+  https://doi.org/10.1111/j.1467-9280.2006.01693.x
+\end{itemize}
+
+\emph{Atribusi AI: Claude (Anthropic) membantu kerangka dan redaksi;
+semua angka dicocokkan ulang penulis dengan data C-L01 (PR \#61), 7
+Desember 2026. Gemini (web) hanya dipakai saat uji. Data peserta
+anonim.}
+
+
+
+
+\end{document}
