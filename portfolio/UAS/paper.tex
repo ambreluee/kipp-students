@@ -199,12 +199,14 @@ mahasiswa lain.
 Kontribusi yang dibahas dalam paper ini adalah \textbf{C-L01: ``Mengukur
 Peningkatan Pemahaman Satu Konsep''}, sebuah \emph{case study} pada tema
 \emph{AI for Learning} yang dikembangkan bersama oleh Tim 01 dan Tim 02.
-Pengguna sasarannya ialah mahasiswa yang belum pernah mempelajari
-probabilitas dan statistika, tetapi perlu memahami probabilitas
-bersyarat dan Teorema Bayes dalam konteks nyata. Artefak ini menunjukkan
-bagaimana Knowledge, Skills, dan AI Prompts dapat dirangkai menjadi
-pengalaman belajar yang hasilnya diukur, bukan hanya diasumsikan
-berhasil.
+Pengguna sasarannya terbagi dua: \textbf{(1) mahasiswa pembelajar} yang
+belum pernah mempelajari probabilitas dan statistika, dengan luaran
+mampu menyusun tabel 2×2 serta menghitung probabilitas bersyarat tanpa
+bantuan AI; serta \textbf{(2) pengembang artefak KIPP berikutnya},
+dengan luaran berupa revisi instrumen latihan kritik jawaban AI berbasis
+bukti empiris. Artefak ini menunjukkan bagaimana Knowledge, Skills, dan
+AI Prompts dapat dirangkai menjadi pengalaman belajar yang hasilnya
+diukur, bukan hanya diasumsikan berhasil.
 
 Paper ini membahas tiga lapis masalah: \textbf{masalah yang penting},
 yaitu orang salah membaca angka peluang dari tes atau sistem otomatis
@@ -329,11 +331,30 @@ menunggu review lintas tim sebelum dinyatakan final
 (\href{https://github.com/azral1962/kipp-triune-academic-commons/pull/61}{PR
 \#61}).
 
-\textbf{Mari gunakan dan kembangkan C-L01:} coba alur belajarnya,
-periksa apakah pengguna benar-benar dapat menjelaskan Teorema Bayes, dan
-sumbangkan perbaikan berdasarkan bukti. Dengan begitu, pekerjaan
-akademik tidak berhenti pada nilai UAS, tetapi menjadi kontribusi yang
-membantu orang lain belajar.
+\textbf{Langkah tindak lanjut konkret dalam 7 hari ke depan:}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Bagi mahasiswa pembelajar (estimasi 30 menit):} Unduh paket
+  C-L01 pada repositori PR \#61, kerjakan pre-test (5 menit), susun
+  tabel 2×2 secara manual dengan pendampingan P-L01 (15 menit), lalu
+  selesaikan post-test tanpa AI (10 menit) untuk menguji apakah Anda
+  mampu menjelaskan alasan di balik jawaban probabilitas bersyarat
+  secara mandiri.
+\item
+  \textbf{Bagi pengembang dan peninjau lintas tim (target sebelum 20
+  Desember 2026):} Lakukan uji ulang menggunakan Form A yang telah
+  direvisi dengan menambah 1 latihan khusus mendeteksi \emph{false
+  positive} sebelum post-test serta memperpanjang alokasi waktu
+  pengerjaan soal S4 menjadi minimal 4 menit, lalu unggah hasil skor dan
+  catatan evaluasi ke kolom komentar \textbf{PR \#61}.
+\end{enumerate}
+
+Dengan langkah terukur ini, pekerjaan akademik tidak berhenti pada nilai
+UAS, tetapi terus berkembang menjadi kontribusi yang membantu orang lain
+belajar.
 
 \section{Daftar Pustaka}\label{daftar-pustaka}
 

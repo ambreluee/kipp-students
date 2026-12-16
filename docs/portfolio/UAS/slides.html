@@ -128,9 +128,6 @@
       margin-right: 0; 
     }
   </style>
-  <script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
-  <script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
-  <link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
@@ -143,197 +140,15 @@
 <div class="columns">
 <div class="column" style="width:45%;">
 <ul>
-<li><strong>Penting:</strong> angka dari tes/chatbot ditelan mentah.</li>
-<li><strong>Akademik:</strong> P(A|B) tertukar dengan P(B|A).</li>
-<li><strong>Kontribusi:</strong> bukti artefak menambah pemahaman.</li>
+<li><strong>Sasaran &amp; Luaran:</strong> Mahasiswa non-probstat (susun tabel 2×2 tanpa AI) &amp; pengembang KIPP (revisi modul S4).</li>
+<li><strong>Penting &amp; Akademik:</strong> Angka tes/chatbot ditelan mentah; P(A|B) tertukar P(B|A) &amp; <em>base rate</em> terabaikan.</li>
+<li><strong>Kontribusi:</strong> Artefak <em>reusable</em> terukur melalui pre/post-test paralel.</li>
 </ul>
 </div><div class="column" style="width:55%;">
-<div class="cell" data-reveal="true" data-fig-width="6.5" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
+<p>%%| fig-width: 6.5 %%{init: {“themeVariables”: {“fontFamily”: “Arial, Helvetica, sans-serif”, “fontSize”: “20px”}, “flowchart”: {“htmlLabels”: false, “padding”: 12, “wrappingWidth”: 400}}}%% flowchart LR A[“Sekarang<br>tugas dinilai<br>lalu terlupa”] –&gt; B[“Kesenjangan<br>belum bisa dicoba<br>dan diukur orang lain”] B –&gt; C[“Target: C-L01<br>dipakai, diuji,<br>dikembangkan”] classDef plain fill:#fff,stroke:#94a3b8,color:#1e293b,stroke-width:1px; classDef warn fill:#fff7ed,stroke:#ea580c,color:#9a3412,stroke-width:1.5px; classDef goal fill:#f0fdf4,stroke:#16a34a,color:#14532d,stroke-width:1.5px; class A,B plain; class C goal;</p>
 
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
+
 </div></div>
-<p><small>Winda Naila Nur Aisyah (L/C Tim 02) · C-L01, Tim 01 + Tim 02 · II2100 KIPP 2026</small></p>
-<aside class="notes">
-<p>Bayangkan setelah UAS selesai, sebagian besar tugas hanya tersimpan di folder dan tidak pernah dibuka lagi. Padahal, mungkin ada bagian dari tugas itu yang bisa membantu mahasiswa lain. Itulah semangat Triune Academic Commons: karya akademik bukan hanya untuk mendapatkan nilai, tetapi menjadi pengetahuan bersama. Kontribusi yang akan saya perkenalkan adalah C-L01, sebuah case study dari Tim 01 dan Tim 02, tempat saya berperan sebagai Leader dan Case Study Tim 02. Ada tiga lapis masalah yang ingin dijawab: masalah penting di kehidupan sehari-hari, masalah akademik pada konsep peluang bersyarat, dan masalah kontribusi, yaitu bagaimana membuktikan artefak benar-benar membantu. Sasarannya mahasiswa yang belum pernah belajar probabilitas dan statistika, khususnya agar mereka memahami probabilitas bersyarat dan Teorema Bayes.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="a-attention" class="slide level2">
-<h2>A — Attention</h2>
-<h3 id="jawaban-ai-terlihat-meyakinkan-tetapi-apakah-kita-paham">Jawaban AI terlihat meyakinkan, tetapi apakah kita paham?</h3>
-<div class="columns">
-<div class="column" style="width:45%;">
-<p><strong>Masalah sebenarnya</strong></p>
-<ul>
-<li>Kondisi probabilitas tertukar.</li>
-<li><em>Base rate</em> diabaikan.</li>
-<li><em>False positive</em> tidak diperhitungkan.</li>
-</ul>
-</div><div class="column" style="width:55%;">
-<div class="cell" data-reveal="true" data-fig-width="6.5" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</div></div>
-<p><strong>Risiko:</strong> pengguna menerima angka chatbot tanpa mampu menjelaskan atau memeriksa alasannya.</p>
-<aside class="notes">
-<p>Masalah yang dipilih C-L01 dekat dengan kehidupan. Misalnya, seseorang mendengar tes dapat mendeteksi 90 persen orang yang sakit. Ketika hasil tesnya positif, ia menyimpulkan peluang dirinya sakit juga 90 persen. Padahal itu dua pertanyaan yang berbeda. Kita perlu memperhitungkan prevalensi penyakit dan kemungkinan hasil positif palsu. Chatbot bisa saja memberi angka dengan percaya diri, tetapi pengguna belum tentu memahami apakah angka itu menjawab pertanyaan yang benar. Jadi, tantangannya bukan sekadar membuat AI menjawab, melainkan membantu mahasiswa berpikir dan menguji jawaban AI.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="i-interest" class="slide level2">
-<h2>I — Interest</h2>
-<h3 id="c-l01-menggabungkan-belajar-mandiri-tutor-socratic-dan-pengujian">C-L01 menggabungkan belajar mandiri, tutor Socratic, dan pengujian</h3>
-<div class="cell" data-reveal="true" data-fig-width="11" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<p><strong>Keputusan:</strong> pilih R3 — Knowledge → Skill → P-L01 → P-L02; tabel 2×2 tetap dikerjakan manual.</p>
-<aside class="notes">
-<p>C-L01 tidak langsung menyuruh mahasiswa bertanya kepada chatbot umum. Tim membandingkan tiga alternatif. R1 adalah belajar mandiri dengan membaca dan menghitung menggunakan tabel 2×2. R2 adalah bertanya langsung kepada chatbot umum; ini cepat, tetapi berisiko membuat pengguna hanya menerima jawaban. R3 menggabungkan materi, latihan manual, Socratic AI Tutor yang bertanya bertahap, dan pemeriksaan miskonsepsi. R3 dipilih karena AI mendampingi proses berpikir, bukan menggantikannya. Alurnya dimulai dari pre-test, memahami materi, membuat tabel 2×2, menggunakan tutor saat buntu, memeriksa pemahaman, lalu mengerjakan post-test tanpa AI.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="d-desire" class="slide level2">
-<h2>D — Desire</h2>
-<h3 id="uji-awal-menunjukkan-skor-naik-tetapi-evaluasi-jawaban-ai-masih-lemah">Uji awal menunjukkan skor naik, tetapi evaluasi jawaban AI masih lemah</h3>
-<div class="columns">
-<div class="column" style="width:50%;">
-<div class="metric">
-<div class="metric-label">
-Rata-rata skor
-</div>
-<div class="metric-value">
-3 → 7,5
-</div>
-<div class="metric-foot">
-dari 10 poin
-</div>
-</div>
-<div class="metric">
-<div class="metric-label">
-Normalized gain
-</div>
-<div class="metric-value">
-0,64
-</div>
-<div class="metric-foot">
-4 dari 4 peserta ≥ 0,5
-</div>
-</div>
-</div><div class="column" style="width:50%;">
-<div class="cell" data-reveal="true" data-fig-width="6.5" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-</div></div>
-<p><small>Uji 6 Desember 2026 · 4 mahasiswa di luar Tim 01/02 · P-L01 v0.4 pada Gemini (web) · data C-L01, PR #61</small></p>
-<aside class="notes">
-<p>Pada uji awal tanggal 6 Desember 2026, empat mahasiswa yang belum pernah belajar probstat mengikuti alur ini. Rata-rata skor mereka naik dari 3 menjadi 7,5 dari 10. Rata-rata normalized gain 0,64, dan seluruh peserta memiliki gain setidaknya 0,5. Pada soal transfer, rata-rata post-test 1,5 dari 2. Tetapi ada temuan penting: kemampuan mengenali kesalahan chatbot masih rendah. Rata-rata S4 hanya 0,75 dari 2, dan tidak ada peserta yang mendapat skor penuh. Artinya, peningkatan nilai belum berarti semua tujuan belajar tercapai. Sebenarnya waktu pilot Form A ke lima orang, soal S4 sudah terlihat paling membingungkan, tetapi belum sempat direvisi. Jumlah peserta juga masih kecil, jadi hasil ini harus dibaca sebagai bukti awal, bukan kesimpulan umum.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-</section>
-<section id="a-action" class="slide level2">
-<h2>A — Action</h2>
-<h3 id="jadikan-hasil-uas-sebagai-sumber-belajar-yang-terus-diperbaiki">Jadikan hasil UAS sebagai sumber belajar yang terus diperbaiki</h3>
-<div class="cell" data-reveal="true" data-fig-width="10" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<div class="callout callout-none no-icon callout-style-simple">
-<div class="callout-body">
-<div class="callout-content">
-<p><strong>Kontribusi bukan sekadar mengunggah file.</strong> Kontribusi berarti meninggalkan karya yang bisa digunakan dan dikembangkan orang lain.</p>
-</div>
-</div>
-</div>
-<aside class="notes">
-<p>Ajakan saya sederhana: jangan berhenti pada membaca artefak atau melihat hasilnya. Cobalah alur belajar C-L01, kerjakan soal tanpa AI, lalu periksa apakah kita benar-benar bisa menjelaskan alasan di balik jawaban. Bagi pengembang, temuan S4 menjadi prioritas revisi: latihan mengenali kesalahan chatbot perlu diberi waktu yang cukup dan diuji ulang. Peran saya sebagai Leader Tim 02 adalah memutuskan rute belajar bersama Rosianna dari Tim 01, menjadi penilai kedua jawaban peserta, memeriksa konsistensi angka, ikut menyusun Learning Path, dan mengoordinasikan review lintas tim. Harapannya, C-L01 tidak berhenti sebagai tugas UAS, tetapi menjadi sumber belajar yang dapat dipakai dan disempurnakan mahasiswa berikutnya. Terima kasih.</p>
-<style type="text/css">
-        span.MJX_Assistive_MathML {
-          position:absolute!important;
-          clip: rect(1px, 1px, 1px, 1px);
-          padding: 1px 0 0 0!important;
-          border: 0!important;
-          height: 1px!important;
-          width: 1px!important;
-          overflow: hidden!important;
-          display:block!important;
-      }</style></aside>
-
-
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">

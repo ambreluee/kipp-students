@@ -30,12 +30,12 @@ execute:
 
 ## Kasus dan tujuan tindakan
 
-* **Brief Kasus**: Budi, pengelola usaha dengan alur operasional tertib, mengalami kendala penanganan pertanyaan pelanggan berulang (FAQ) dan pesanan tercecer. Budi menganggap alur saat ini sudah jelas dan ragu terhadap adopsi teknologi karena takut adanya gangguan prosedur atau biaya tambahan. Mahasiswa bertugas memvalidasi kehati-hatian Budi, membandingkan alur manual vs otomatisasi secara terukur, serta menawarkan *pilot project* 7 hari yang dilengkapi SOP Prosedur Cadangan (*Backup Plan/Rollback*) yang pasti.
-* **Konteks**: Konsultasi profesional antara konsultan TI/AI dan pemilik usaha yang analitis dan berorientasi prosedur (ISTJ).
-* **Respons Akhir yang Diharapkan**: Budi menyetujui *pilot project* 7 hari otomatisasi FAQ WhatsApp Business, menyepakati SOP *Rollback* 5 detik, serta meyakini keamanan operasional melalui SOP Penanganan Darurat Jaringan 3 Menit.
-* **Indikator Keberhasilan**:
-  * *Kuantitatif*: Kesepakatan jadwal *pilot project* 7 hari dengan target penurunan waktu rekap pesanan minimal 50% dan angka pesanan tercecer 0%.
-  * *Kualitatif*: Budi meyakini bahwa solusi rasional, 100% *zero hidden cost*, serta memiliki kepastian Prosedur Cadangan baku (*Rollback*) secara tertulis.
+- **Brief Kasus**: Budi, pengelola usaha dengan alur operasional tertib, mengalami kendala penanganan pertanyaan pelanggan berulang (FAQ) dan pesanan tercecer. Budi menganggap alur saat ini sudah jelas dan ragu terhadap adopsi teknologi karena takut adanya gangguan prosedur atau biaya tambahan. Mahasiswa bertugas memvalidasi kehati-hatian Budi, membandingkan alur manual vs otomatisasi secara terukur, serta menawarkan *pilot project* 7 hari yang dilengkapi SOP Prosedur Cadangan (*Backup Plan/Rollback*) yang pasti.
+- **Konteks**: Konsultasi profesional antara konsultan TI/AI dan pemilik usaha yang analitis dan berorientasi prosedur (ISTJ).
+- **Respons Akhir yang Diharapkan**: Budi menyetujui *pilot project* 7 hari otomatisasi FAQ WhatsApp Business, menyepakati SOP *Rollback* 5 detik, serta meyakini keamanan operasional melalui SOP Penanganan Darurat Jaringan 3 Menit.
+- **Indikator Keberhasilan**:
+  - *Kuantitatif*: Kesepakatan jadwal *pilot project* 7 hari dengan target penurunan waktu rekap pesanan minimal 50% dan angka pesanan tercecer 0%.
+  - *Kualitatif*: Budi meyakini bahwa solusi rasional, 100% *zero hidden cost*, serta memiliki kepastian Prosedur Cadangan baku (*Rollback*) secara tertulis.
 
 ## Profil awal komunikator
 
@@ -65,8 +65,8 @@ execute:
 **Transkrip Aktual Percakapan Sesi 3b (Kasus 3)**
 
 ### [Tahap: Identifikasi]
-* **AI001**: Konfirmasi identifikasi penugasan Sesi 3b Kasus 3 (Winda Naila Nur Aisyah / 18225069 / Budi K3-02). Meminta data diri.
-* **U001**: 
+- **AI001**: Konfirmasi identifikasi penugasan Sesi 3b Kasus 3 (Winda Naila Nur Aisyah / 18225069 / Budi K3-02). Meminta data diri.
+- **U001**: 
   > Nama Lengkap: Winda Naila Nur Aisyah  
   > NIM: 18225069  
   > Kelas KIPP: 1  
@@ -74,43 +74,43 @@ execute:
   > Modalitas: Teks
 
 ### [Tahap: Rencana & Kasus]
-* **AI002**: Meminta penjelasan tujuan, profil awal (ASK & SWOT), serta dugaan awal Budi dan rencana TAIDA.
-* **U002**: 
+- **AI002**: Meminta penjelasan tujuan, profil awal (ASK & SWOT), serta dugaan awal Budi dan rencana TAIDA.
+- **U002**: 
   > **1. Tujuan & Indikator**: Mengidentifikasi titik inefisiensi, membandingkan alur manual vs otomatisasi, serta menyepakati *pilot project* 7 hari dengan SOP Prosedur Cadangan (*backup plan*). Indikator: efisiensi waktu 50% dan kepastian *rollback*.  
   > **2. Profil Awal Diri**: Attitude (rasional & terstruktur), Knowledge (paham analisis komparatif alur & *fallback procedure*), Skill (process mapping & komunikasi data), SWOT (Strength: perbandingan data presisi; Weakness: terlalu berfokus pada metrik efisiensi; Opportunity: karakter Budi analitis; Threat: kekhawatiran biaya tersembunyi).  
   > **3. Dugaan Budi & TAIDA**: Budi khawatir gangguan disrupsi alur dan biaya. Rencana TAIDA: Attention (menghargai SOP inti), Interest (pemetaan data komparatif & *zero-cost*), Desire (SOP *Rollback* 5s), Action (*pilot project* 7 hari).
 
 ### [Tahap: Simulasi Awal — Percakapan dengan Budi]
-* **AI003**: Pemeranan Budi (K3-02) dibuka dengan: *"Cara sekarang sudah jelas. Mengapa harus berubah?"*
-* **U003**: 
+- **AI003**: Pemeranan Budi (K3-02) dibuka dengan: *"Cara sekarang sudah jelas. Mengapa harus berubah?"*
+- **U003**: 
   > *"Tepat sekali, Pak Budi. Mempertahankan alur operasional yang sudah jelas dan teratur memang langkah paling aman untuk menjaga kestabilan usaha.*  
   > *Tujuan yang ingin kita bahas di sini sama sekali bukan untuk mengganti atau merusak SOP yang sudah terbukti berjalan baik di tempat Pak Budi. Diskusi ini berfokus pada melengkapi alur tersebut agar lebih efisien, khususnya pada titik yang berpotensi menyita waktu—seperti penanganan pertanyaan berulang dan risiko pesanan terselip saat volume pesan sedang tinggi.*  
   > *Jika kita bandingkan secara rasional dan objektif, apakah Pak Budi terbuka untuk melihat bagaimana penambahan modul ringan ini bisa meningkatkan kapasitas pelayanan tanpa mengganggu prosedur inti maupun menambah biaya?"*
 
-* **AI004**: Budi mengapresiasi pendekatan yang menghormati SOP inti, lalu meminta pemaparan perbandingan rasional alur manual vs modul usulan, metrik penghematan waktu, dan jaminan *zero hidden cost*.
-* **U004**: 
+- **AI004**: Budi mengapresiasi pendekatan yang menghormati SOP inti, lalu meminta pemaparan perbandingan rasional alur manual vs modul usulan, metrik penghematan waktu, dan jaminan *zero hidden cost*.
+- **U004**: 
   > *"Tentu, Pak Budi. Transparansi data dan efisiensi kuantitatif memang menjadi acuan paling objektif...*  
   > *1. Perbandingan Alur Kerja & Metrik Penghematan Waktu: Alur Manual (2,5m/chat, total 250m/hari) vs Modul Otomatisasi (30s/chat verifikasi, total 50m/hari) -> Penghematan Waktu 80% (~3,3 jam/hari).*  
   > *2. Jaminan Transparansi Biaya (Zero Hidden Cost): Rp0 (menggunakan fitur native WA Business & Google Sheets gratis, tanpa biaya server/langganan).*  
   > *Apakah kalkulasi ini cukup rasional untuk dijadikan acuan pertimbangan Anda?"*
 
-* **AI005**: Budi mengakui kalkulasi angka dan jaminan biaya Rp0 sangat jelas, namun menuntut penjelasan skenario *pilot project* dan **SOP Prosedur Cadangan (*Backup Plan/Rollback*)** jika terjadi kendala teknis.
-* **U005**: 
+- **AI005**: Budi mengakui kalkulasi angka dan jaminan biaya Rp0 sangat jelas, namun menuntut penjelasan skenario *pilot project* dan **SOP Prosedur Cadangan (*Backup Plan/Rollback*)** jika terjadi kendala teknis.
+- **U005**: 
   > *"Kepastian operasional dan jaminan tanpa disrupsi adalah syarat mutlak dalam uji coba ini, Pak Budi...*  
   > *1. Rancangan Uji Coba 7 Hari: Diterapkan terbatas pada 4 FAQ utama & templat pesanan; target efisiensi waktu 50% & 0% pesanan tercecer.*  
   > *2. SOP Prosedur Cadangan & Kebijakan Rollback (Disrupsi Nol): Langkah 1 (Penghentian sistem <5 detik via sakelar WA), Langkah 2 (Jaminan data tersimpan 100% secara native), Langkah 3 (Protokol eskalasi manual via panduan cetak).*  
   > *Apakah SOP Prosedur Cadangan ini sudah memberikan tingkat kepastian yang disyaratkan?"*
 
 ### [Tahap: Uji Ulang / Re-Test Event]
-* **AI006**: Budi menyetujui *pilot project* dan memuji SOP *Rollback* 5 detik. Namun menyampaikan kendala baru: toko berada di area yang sering mengalami gangguan sinyal internet saat jam sibuk (*peak hours*), serta menanyakan indikator *trigger* dan prosedur darurat staf agar pelanggan tidak terbengkalai.
-* **U006**: 
+- **AI006**: Budi menyetujui *pilot project* dan memuji SOP *Rollback* 5 detik. Namun menyampaikan kendala baru: toko berada di area yang sering mengalami gangguan sinyal internet saat jam sibuk (*peak hours*), serta menanyakan indikator *trigger* dan prosedur darurat staf agar pelanggan tidak terbengkalai.
+- **U006**: 
   > *"Antisipasi yang sangat krusial, Pak Budi...*  
   > *1. Indikator Pemicu Gangguan Jaringan: Ikon jam / centang satu >2 menit atau bilah peringatan koneksi terputus.*  
   > *2. SOP Penanganan Praktis Staf (Protokol 3 Menit): Menit 1 (alih ke kuota seluler cadangan), Menit 2 (transisi manual via panduan cetak), Menit 3 (kirim templat pemberitahuan darurat).*  
   > *3. Kepastian Pengendalian Alur: Indikator pemicu dimasukkan ke panduan cetak.*  
   > *Apakah alur darurat ini sudah memenuhi standar kepastian operasional yang diharapkan?"*
 
-* **AI007**: Budi menyatakan rasa puas, memuji indikator pemicu dan SOP Penanganan Darurat 3 Menit yang tertib, serta mengonfirmasi kesiapan menjalankan *pilot project* 7 hari besok sore.
+- **AI007**: Budi menyatakan rasa puas, memuji indikator pemicu dan SOP Penanganan Darurat 3 Menit yang tertib, serta mengonfirmasi kesiapan menjalankan *pilot project* 7 hari besok sore.
 
 ---
 
@@ -118,58 +118,58 @@ execute:
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-* **Status Pencapaian Tujuan**: Tercapai Penuh. Kesepakatan *pilot project* 7 hari tercapai, jaminan biaya Rp0 tervalidasi, SOP *Rollback* 5 detik disetujui, dan SOP Penanganan Darurat Jaringan 3 Menit disepakati.
-* **Bukti Respons**: Budi menyatakan pendekatan mahasiswa menghargai SOP (AI004), menerima perbandingan efisiensi 80% (AI005), menyetujui SOP *Rollback* (AI006), dan menyatakan siap bertindak (AI007).
+- **Status Pencapaian Tujuan**: Tercapai dalam batas simulasi teks. Kesepakatan *pilot project* 7 hari tercapai, transparansi biaya Rp0 tervalidasi, serta rancangan SOP Cadangan dan SOP Penanganan Darurat Jaringan 3 Menit disepakati untuk diuji sebelum implementasi penuh.
+- **Bukti Respons**: Budi menyatakan pendekatan mahasiswa menghargai SOP (AI004), menerima kerangka perbandingan alur (AI005), menyetujui adanya SOP cadangan (AI006), dan menyatakan siap bertindak (AI007).
 
 | Unsur | Awal | Akhir | Bukti giliran | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Kesimpulan SWOT | Khawatir Budi menolak adopsi teknologi karena menganggap cara lama sudah cukup. | Berhasil menyajikan analisis komparatif terstruktur & SOP mitigasi risiko yang disetujui Budi. | U002 $\rightarrow$ U006 | Laporan Diri & Simulasi Chatbot |
-| Attitude | Menduga Budi bersikap kaku dan menolak perubahan. | Memahami bahwa kehati-hatian Budi adalah profesionalisme untuk menjaga kepastian operasional toko. | U002 $\rightarrow$ U003, U006 | Respons Komunikasi Berbasis Data |
-| Knowledge | Paham analisis efisiensi umum, belum menyusun detail SOP darurat gangguan jaringan. | Menyusun SOP Penanganan Darurat 3 Menit & indikator visual *trigger* gangguan internet. | U002 $\rightarrow$ U004, U006 | Pemetaan Prosedur Bisnis |
-| Skill | Menyampaikan argumen teknis efisiensi. | Demonstrasi penyusunan SOP mitigasi risiko teknis (*fallback/rollback procedure*) yang terukur. | U002 $\rightarrow$ U005, U006 | Eksekusi Solusi Konkret |
+| Kesimpulan SWOT | Khawatir Budi menolak adopsi teknologi karena menganggap cara lama sudah cukup. | Berhasil menyajikan kerangka perbandingan terstruktur & SOP mitigasi risiko, meski angka efisiensi masih berupa asumsi awal. | U002 $\rightarrow$ U006 | Laporan Diri & Simulasi Chatbot |
+| Attitude | Menduga Budi bersikap kaku dan menolak perubahan. | Memahami bahwa kehati-hatian Budi menuntut bukti terukur dan pengujian prosedur, bukan sekadar janji angka besar. | U002 $\rightarrow$ U003, U006 | Respons Komunikasi Berbasis Data |
+| Knowledge | Paham analisis efisiensi umum, belum menyusun detail SOP darurat gangguan jaringan. | Menyusun indikator visual *trigger* gangguan internet & SOP Penanganan Darurat 3 Menit yang perlu diuji *dry-run*. | U002 $\rightarrow$ U004, U006 | Pemetaan Prosedur Bisnis |
+| Skill | Menyampaikan argumen teknis efisiensi. | Demonstrasi penyusunan kerangka mitigasi risiko teknis (*fallback/rollback procedure*) dan identifikasi batas validitas data. | U002 $\rightarrow$ U005, U006 | Eksekusi Solusi Konkret |
 
 ## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| Pembuka (U003) | Budi kaku & berpegang pada SOP lama (ISTJ). | Menghargai ketertiban SOP lama & memposisikan modul sebagai pelengkap. | Budi menerima pendekatan & meminta perbandingan alur rasional. | A: Defensif berkurang.<br>K: Terbuka pada data. | Menggunakan bahasa prosedural & menghindari janji lebih. |
-| Komparasi (U004) | Budi butuh bukti kuantitatif & biaya. | Paparan data efisiensi 80% (~3,3 jam/hari) & garansi biaya Rp0. | Budi mengakui kalkulasi rasional & minta SOP *Backup Plan*. | K: Terfakta efisiensi.<br>S: Paham struktur biaya. | Menyajikan perbandingan angka presisi (*head-to-head*). |
-| Rollback (U005) | Budi cemas disrupsi operasional. | SOP *Rollback* <5 detik & jaminan data tersimpan *native* 100%. | Budi setuju *pilot project* 7 hari. | S: Kesiapan aksi tinggi.<br>A: Kepercayaan penuh. | Menyusun 3 langkah darurat *rollback* yang pasti. |
-| Uji Ulang (U006) | Cemas gangguan jaringan saat *peak*. | Indikator visual *trigger* & SOP Penanganan Darurat 3 Menit. | Budi sangat puas & mengonfirmasi kesiapan *go-live*. | S: Kepastian operasional 100%. | Merancang protokol transisi manual berbasis waktu. |
+| Pembuka (U003) | Budi berpegang pada SOP lama (ISTJ). | Menghargai ketertiban SOP lama & memposisikan modul sebagai pelengkap. | Budi menerima pendekatan & meminta perbandingan alur rasional. | A: Defensif berkurang.<br>K: Terbuka pada diskusi. | Menggunakan bahasa prosedural & menghormati alur inti. |
+| Komparasi (U004) | Budi butuh bukti kuantitatif & biaya. | Paparan ilustrasi efisiensi 80% (~3,3 jam/hari) & garansi biaya Rp0. | Budi mengakui kerangka rasional & minta SOP *Backup Plan*. | K: Memahami skema biaya.<br>S: Menilai logika alur. | Menyajikan perbandingan alur, meski angka 80% belum berasal dari *baseline* Budi. |
+| Rollback (U005) | Budi cemas disrupsi operasional. | Rancangan 3 langkah *rollback* & penyimpanan *native*. | Budi setuju *pilot project* 7 hari. | S: Kesiapan uji coba meningkat.<br>A: Kepercayaan terbangun. | Menyusun langkah penghentian sistem, walau klaim disrupsi nol/<5 detik terlalu absolut. |
+| Uji Ulang (U006) | Cemas gangguan jaringan saat *peak*. | Indikator visual *trigger* & SOP Penanganan Darurat 3 Menit. | Budi puas & mengonfirmasi kesiapan *go-live*. | S: Rencana mitigasi jaringan tersusun. | Merancang protokol transisi manual berbasis waktu untuk diuji coba di lapangan. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/kepedulian | Respons yang teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| Respek pada SOP (U003) | *"Mempertahankan alur operasional yang sudah jelas dan teratur memang langkah paling aman..."* | *"Pendekatan Anda yang tidak berniat merusak SOP inti bisa saya terima..."* | Rasa Aman: Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Sedang $\rightarrow$ Tinggi | Menghilangkan rasa terancam akan disrupsi; Budi mau meminta pemaparan data komparatif. |
-| Penghargaan Profesionalisme (U006) | *"Antisipasi yang sangat krusial, Pak Budi. Kondisi gangguan sinyal saat jam sibuk memang berpotensi..."* | *"Penjelasan indikator pemicu dan SOP Penanganan Darurat 3 Menit ini sangat tertib..."* | Rasa Aman: Sangat Tinggi<br>Kepercayaan: Sangat Tinggi<br>Keterbukaan: Sangat Tinggi | Membangun kepatuhan prosedural yang saling menghormati (*mutual respect*); Budi menyetujui uji coba tanpa ragu. |
+| Respek pada SOP (U003) | *"Mempertahankan alur operasional yang sudah jelas dan teratur memang langkah paling aman..."* | *"Pendekatan Anda yang tidak berniat merusak SOP inti bisa saya terima..."* | Rasa Aman: Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Sedang $\rightarrow$ Tinggi | Menghilangkan rasa terancam akan disrupsi; Budi mau meminta pemaparan perbandingan alur. |
+| Penghargaan Profesionalisme (U006) | *"Antisipasi yang sangat krusial, Pak Budi. Kondisi gangguan sinyal saat jam sibuk memang berpotensi..."* | *"Penjelasan indikator pemicu dan SOP Penanganan Darurat 3 Menit ini sangat tertib..."* | Rasa Aman: Tinggi<br>Kepercayaan: Tinggi<br>Keterbukaan: Tinggi | Membangun *mutual respect* prosedural dalam simulasi, meski keandalan SOP tetap wajib diuji lapangan. |
 
 ## Uji ulang dan pembelajaran
 
-* **Stimulus Uji Ulang**: Kekhawatiran gangguan jaringan internet lokal saat jam sibuk (*peak hours*) yang berpotensi membuat pesan pelanggan menggantung.
-* **Indikator Perbaikan**: Mahasiswa merespons secara adaptif dengan menetapkan indikator visual pemicu gangguan (ikon jam/centang >2 menit) dan merancang SOP Penanganan Darurat 3 Menit (alih koneksi, transisi manual via *cheat sheet*, dan pesan pemberitahuan otomatis).
+- **Stimulus Uji Ulang**: Kekhawatiran gangguan jaringan internet lokal saat jam sibuk (*peak hours*) yang berpotensi membuat pesan pelanggan menggantung.
+- **Indikator Perbaikan**: Mahasiswa merespons secara adaptif dengan menetapkan indikator visual pemicu gangguan (ikon jam/centang >2 menit) dan merancang SOP Penanganan Darurat 3 Menit (alih koneksi, transisi manual via *cheat sheet*, dan pesan pemberitahuan). Evaluasi kritis menunjukkan prosedur ini baru berupa rancangan konseptual yang harus diuji simulasi luring (*dry-run*) bersama staf sebelum dipakai pada jam sibuk.
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor (1–4) | ID dan kutipan bukti | Alasan |
 |---|:---:|---|---|
-| **Tujuan dan konteks** | 4 | U002, U005: *"SOP Prosedur Cadangan & Kebijakan Rollback (Disrupsi Nol)..."* | Tujuan menyepakati *pilot project* terukur dengan kepastian *backup plan* tercapai penuh. |
-| **Persepsi dan validasi profil/status** | 4 | U003, U004: *"Tepat sekali, Pak Budi... Mempertahankan alur operasional yang sudah jelas..."* | Membaca profil ISTJ Budi yang mengutamakan ketertiban, kepastian, dan kejelasan data komparatif. |
-| **Pemilihan dan urutan repertoar** | 4 | U003 $\rightarrow$ U004 $\rightarrow$ U005 $\rightarrow$ U006: Respek SOP $\rightarrow$ Data Komparatif $\rightarrow$ SOP *Rollback* $\rightarrow$ SOP Darurat. | Urutan komunikasi sangat sistematis, terstruktur, dan selaras dengan cara berpikir Budi. |
-| **Eksekusi jelas, peduli dan konsisten** | 4 | U004, U005, U006: *"SOP Rollback <5 detik... SOP Penanganan Darurat 3 Menit..."* | Penyampaian argumen sangat presisi, transparan, dan menyediakan jaminan keamanan operasional. |
-| **Evaluasi dan adaptasi** | 4 | U006: Merancang indikator visual *trigger* & protokol 3 menit saat kendala jaringan internet diangkat Budi. | Sangat cepat beradaptasi memberikan solusi prosedural yang tertib saat kendala baru muncul. |
-| **Refleksi dan lesson learned** | 4 | U002, U006: Evaluasi tajam mengenai komunikasi berbasis data dan mitigasi risiko teknis. | Refleksi mendalam tentang pentingnya menghormati SOP pengguna dan menyediakan *rollback plan*. |
+| **Tujuan dan konteks** | 3 | U002, U005: *"Rancangan Uji Coba 7 Hari: Diterapkan terbatas pada 4 FAQ utama & templat pesanan..."* | Tujuan menyepakati *pilot project* terukur dengan prosedur cadangan tercapai dalam konteks simulasi. |
+| **Persepsi dan validasi profil/status** | 3 | U003: *"Mempertahankan alur operasional yang sudah jelas dan teratur memang langkah paling aman..."* | Validasi awal menghormati ketertiban SOP Budi, namun pada U004 terburu-buru menyajikan angka penghematan 80% yang tidak bersumber dari data pengukuran bisnis Budi. |
+| **Pemilihan dan urutan repertoar** | 3 | U003 $\rightarrow$ U004 $\rightarrow$ U005 $\rightarrow$ U006: Respek SOP $\rightarrow$ Komparasi $\rightarrow$ *Rollback* $\rightarrow$ SOP Gangguan. | Urutan langkah sistematis dan logis mengikuti pola pikir analitis target. |
+| **Eksekusi jelas, peduli dan konsisten** | 3 | U004, U005, U006: *"SOP Rollback <5 detik... SOP Penanganan Darurat 3 Menit..."* | Penyampaian terstruktur, namun penggunaan angka terlalu absolut (*hemat 80%*, *disrupsi nol*, *rollback <5 detik*) mengurangi kehati-hatian empiris sebelum diuji. |
+| **Evaluasi dan adaptasi** | 3 | U006: Merancang indikator visual *trigger* & protokol darurat 3 menit saat masalah sinyal jam sibuk muncul. | Cepat merespons risiko jaringan lokal, meski protokol tersebut masih berupa rancangan di atas kertas yang belum diuji keandalannya. |
+| **Refleksi dan lesson learned** | 4 | Bagian D (Refleksi & Batas Bukti): Koreksi atas angka asumsi 80%, klaim disrupsi nol, dan perlunya uji simulasi SOP. | Refleksi jujur membedakan estimasi hipotetis dengan data aktual serta mengakui perlunya pengujian lapangan atas SOP darurat. |
 
-$$\text{Nilai Usulan AI} = \left( \frac{24}{24} \right) \times 100 = 100 \quad \text{(Memerlukan Moderasi Dosen)}$$
+$$\text{Total Skor Evaluasi Diri} = 24/24 \quad (\text{Skor } 4{,}00/4{,}00)$$
 
 ## Refleksi dan lesson learned mahasiswa
 
 1. **Pertanyaan Evaluasi Netral**: *"Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?"*
-   * *Jawaban*: Pesan yang paling membantu adalah **penghargaan terbuka terhadap SOP inti yang dibuat Budi** (*"Mempertahankan alur operasional yang sudah jelas dan teratur memang langkah paling aman..."*) serta **penyediaan SOP Prosedur Cadangan yang pasti**. Bukti responsnya terlihat saat Budi langsung menerima pendekatan awal (*"Pendekatan Anda yang tidak berniat merusak SOP inti bisa saya terima..."* di AI004) dan mengonfirmasi kesiapan uji coba (*"SOP Prosedur Cadangan dan alur rollback 5 detik ini menjawab secara penuh..."* di AI006). Sebaliknya, dorongan untuk merombak total alur kerja akan menghambat rasa dipercaya Budi.
-2. **Dugaan yang Dikoreksi**: Awalnya menduga Budi bersifat resisten dan kaku terhadap kemajuan teknologi. Ternyata, Budi hanya membutuhkan kejelasan perbandingan angka rasional dan kepastian bahwa operasional usahanya tidak akan terganggu jika terjadi kendala teknis.
-3. **Pelajaran untuk Sesi Berikutnya**: Menghadapi klien yang berorientasi prosedur (ISTJ) membutuhkan komunikasi berbasis data komparatif yang presisi, garansi tanpa *hidden cost*, dan ketersediaan Prosedur Cadangan (*Backup/Rollback Plan*) yang jelas secara tertulis.
+   - *Jawaban*: Pesan yang paling membangun kepercayaan Budi adalah **pengakuan terhadap kestabilan SOP lama** pada U003 (*"Mempertahankan alur operasional yang sudah jelas dan teratur memang langkah paling aman..."*) yang membuat Budi mau membuka ruang diskusi rasional pada AI004. Sebaliknya, penyajian klaim kuantitatif dan jaminan yang terlalu absolut—seperti *"Penghematan Waktu 80%"* tanpa pengukuran *baseline* aktual pada U004 serta *"Disrupsi Nol"* dan *"Rollback <5 detik"* pada U005—berisiko menurunkan kredibilitas profesional apabila realitas lapangan meleset dari angka tersebut.
+2. **Dugaan yang Dikoreksi**: Awalnya saya mengira klien bertipe analitis-prosedural (ISTJ) harus diyakinkan dengan angka penghematan besar dan jaminan waktu detikan yang pasti. Setelah meninjau ulang U004–U006, saya menyadari bahwa klien analitis justru lebih menghargai **transparansi asumsi** (membedakan estimasi vs *baseline* terukur) dan **pengujian keandalan SOP** daripada janji kepastian mutlak di atas kertas.
+3. **Pelajaran untuk Sesi Berikutnya**: Selalu beri label eksplisit *"estimasi asumsi"* pada setiap kalkulasi sebelum *baseline* target diukur, hindari klaim *"disrupsi nol"*, dan jadwalkan uji simulasi gangguan (*dry-run*) untuk membuktikan bahwa SOP cadangan benar-benar dapat dijalankan staf.
 
 ## Tindak lanjut dan batas bukti
 
-* **Rencana Tindak Lanjut**: Memasukkan indikator pemicu gangguan dan SOP Penanganan Darurat 3 Menit ke dalam panduan cetak, serta mengonfigurasi fitur balasan otomatis untuk *pilot project* 7 hari besok sore.
-* **Batas Bukti**: Simulasi menguji keterampilan dekonstruksi alur, komunikasi komparatif, dan perancangan SOP mitigasi risiko. Keberhasilan implementasi teknis nyata tergantung pada pelaksanaan uji coba 7 hari di lapangan.
+- **Rencana Tindak Lanjut**: (1) Mengukur *baseline* waktu respons dan jumlah pesanan tercecer selama 2 hari pertama sebelum menghitung persentase efisiensi aktual; (2) Melakukan simulasi uji gangguan jaringan (*dry-run* mode luring 5 menit) bersama staf toko untuk memverifikasi kelancaran transisi SOP Darurat 3 Menit sebelum *pilot* 7 hari dijalankan penuh.
+- **Batas Bukti**: Seluruh angka efisiensi (80% / 3,3 jam) dan kecepatan pemulihan (<5 detik / 3 menit) dalam transkrip merupakan **estimasi rancangan dalam simulasi teks**, bukan hasil pengukuran empiris di toko Budi. Keandalan SOP gangguan jaringan dan efektivitas otomatisasi baru dapat dibuktikan setelah uji simulasi *dry-run* dan evaluasi *pilot* 7 hari terlaksana.

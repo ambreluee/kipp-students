@@ -26,7 +26,7 @@ execute:
 
 Karya mahasiswa sering berhenti di penilaian dan tidak disusun untuk dipakai kembali. **KIPP Triune Academic Commons** mengajak mahasiswa mengubah hasil belajar menjadi sumber pengetahuan bersama: artefak yang dapat dipahami, dicoba, diperiksa, dan dikembangkan oleh mahasiswa lain.
 
-Kontribusi yang dibahas dalam paper ini adalah **C-L01: “Mengukur Peningkatan Pemahaman Satu Konsep”**, sebuah *case study* pada tema *AI for Learning* yang dikembangkan bersama oleh Tim 01 dan Tim 02. Pengguna sasarannya ialah mahasiswa yang belum pernah mempelajari probabilitas dan statistika, tetapi perlu memahami probabilitas bersyarat dan Teorema Bayes dalam konteks nyata. Artefak ini menunjukkan bagaimana Knowledge, Skills, dan AI Prompts dapat dirangkai menjadi pengalaman belajar yang hasilnya diukur, bukan hanya diasumsikan berhasil.
+Kontribusi yang dibahas dalam paper ini adalah **C-L01: “Mengukur Peningkatan Pemahaman Satu Konsep”**, sebuah *case study* pada tema *AI for Learning* yang dikembangkan bersama oleh Tim 01 dan Tim 02. Pengguna sasarannya terbagi dua: **(1) mahasiswa pembelajar** yang belum pernah mempelajari probabilitas dan statistika, dengan luaran mampu menyusun tabel 2×2 serta menghitung probabilitas bersyarat tanpa bantuan AI; serta **(2) pengembang artefak KIPP berikutnya**, dengan luaran berupa revisi instrumen latihan kritik jawaban AI berbasis bukti empiris. Artefak ini menunjukkan bagaimana Knowledge, Skills, dan AI Prompts dapat dirangkai menjadi pengalaman belajar yang hasilnya diukur, bukan hanya diasumsikan berhasil.
 
 Paper ini membahas tiga lapis masalah: **masalah yang penting**, yaitu orang salah membaca angka peluang dari tes atau sistem otomatis dan menerima jawaban chatbot begitu saja; **masalah akademik**, yaitu tertukarnya P(A|B) dengan P(B|A) serta diabaikannya *base rate*; dan **masalah kontribusi**, yaitu bagaimana membuktikan bahwa sebuah artefak belajar benar-benar meningkatkan pemahaman.
 
@@ -66,7 +66,12 @@ C-L01 dapat dipakai sebagai contoh merancang belajar berbantuan AI yang tetap me
 
 Yang diwariskan bukan jawaban tugas, melainkan prosedur, instrumen, rubrik, data anonim, dan evaluasi yang dapat ditinjau. Sebagai *Leader/Case Study* Tim 02, kontribusi saya adalah memutuskan rute R3 bersama Rosianna (L/C Tim 01) pada 5 Desember 2026, menjadi penilai kedua jawaban peserta, memeriksa konsistensi angka hasil uji, ikut menyusun *Learning Path* tema 01, serta mengoordinasikan review lintas tim untuk anggota Tim 02. Artefak masih berstatus draf dan menunggu review lintas tim sebelum dinyatakan final ([PR #61](https://github.com/azral1962/kipp-triune-academic-commons/pull/61)).
 
-**Mari gunakan dan kembangkan C-L01:** coba alur belajarnya, periksa apakah pengguna benar-benar dapat menjelaskan Teorema Bayes, dan sumbangkan perbaikan berdasarkan bukti. Dengan begitu, pekerjaan akademik tidak berhenti pada nilai UAS, tetapi menjadi kontribusi yang membantu orang lain belajar.
+**Langkah tindak lanjut konkret dalam 7 hari ke depan:**
+
+1. **Bagi mahasiswa pembelajar (estimasi 30 menit):** Unduh paket C-L01 pada repositori PR #61, kerjakan pre-test (5 menit), susun tabel 2×2 secara manual dengan pendampingan P-L01 (15 menit), lalu selesaikan post-test tanpa AI (10 menit) untuk menguji apakah Anda mampu menjelaskan alasan di balik jawaban probabilitas bersyarat secara mandiri.
+2. **Bagi pengembang dan peninjau lintas tim (target sebelum 20 Desember 2026):** Lakukan uji ulang menggunakan Form A yang telah direvisi dengan menambah 1 latihan khusus mendeteksi *false positive* sebelum post-test serta memperpanjang alokasi waktu pengerjaan soal S4 menjadi minimal 4 menit, lalu unggah hasil skor dan catatan evaluasi ke kolom komentar **PR #61**.
+
+Dengan langkah terukur ini, pekerjaan akademik tidak berhenti pada nilai UAS, tetapi terus berkembang menjadi kontribusi yang membantu orang lain belajar.
 
 # Daftar Pustaka
 
