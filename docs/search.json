@@ -5836,7 +5836,7 @@
     "href": "portfolio/UAS/slides.html#t-target",
     "title": "Portfolio KIPP-2",
     "section": "T — Target",
-    "text": "T — Target\nBagaimana jika tugas UAS kita tetap berguna setelah dinilai?\n\n\n\nSasaran & Luaran: Mahasiswa non-probstat (susun tabel 2×2 tanpa AI) & pengembang KIPP (revisi modul S4).\nPenting & Akademik: Angka tes/chatbot ditelan mentah; P(A|B) tertukar P(B|A) & base rate terabaikan.\nKontribusi: Artefak reusable terukur melalui pre/post-test paralel.\n\n\n%%| fig-width: 6.5 %%{init: {“themeVariables”: {“fontFamily”: “Arial, Helvetica, sans-serif”, “fontSize”: “20px”}, “flowchart”: {“htmlLabels”: false, “padding”: 12, “wrappingWidth”: 400}}}%% flowchart LR A[“Sekarangtugas dinilailalu terlupa”] –&gt; B[“Kesenjanganbelum bisa dicobadan diukur orang lain”] B –&gt; C[“Target: C-L01dipakai, diuji,dikembangkan”] classDef plain fill:#fff,stroke:#94a3b8,color:#1e293b,stroke-width:1px; classDef warn fill:#fff7ed,stroke:#ea580c,color:#9a3412,stroke-width:1.5px; classDef goal fill:#f0fdf4,stroke:#16a34a,color:#14532d,stroke-width:1.5px; class A,B plain; class C goal;"
+    "text": "T — Target\nBagaimana jika tugas UAS kita tetap berguna setelah dinilai?\n\n\n\nPenting: angka dari tes/chatbot ditelan mentah.\nAkademik: P(A|B) tertukar dengan P(B|A).\nKontribusi: bukti artefak menambah pemahaman.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWinda Naila Nur Aisyah (L/C Tim 02) · C-L01, Tim 01 + Tim 02 · II2100 KIPP 2026\n\nBayangkan setelah UAS selesai, sebagian besar tugas hanya tersimpan di folder dan tidak pernah dibuka lagi. Padahal, mungkin ada bagian dari tugas itu yang bisa membantu mahasiswa lain. Itulah semangat Triune Academic Commons: karya akademik bukan hanya untuk mendapatkan nilai, tetapi menjadi pengetahuan bersama. Kontribusi yang akan saya perkenalkan adalah C-L01, sebuah case study dari Tim 01 dan Tim 02, tempat saya berperan sebagai Leader dan Case Study Tim 02. Ada tiga lapis masalah yang ingin dijawab: masalah penting di kehidupan sehari-hari, masalah akademik pada konsep peluang bersyarat, dan masalah kontribusi, yaitu bagaimana membuktikan artefak benar-benar membantu. Sasarannya mahasiswa yang belum pernah belajar probabilitas dan statistika, khususnya agar mereka memahami probabilitas bersyarat dan Teorema Bayes."
   },
   {
     "objectID": "portfolio/UTS/hasil_2a.html",
@@ -7634,5 +7634,33 @@
     "title": "Minggu 14 — AI-Mediated Communication",
     "section": "Pegangan satu menit",
     "text": "Pegangan satu menit\n\nUse AI to increase human competence. Keep authority explicit. Keep relationship-critical communication human-owned."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#a-attention",
+    "href": "portfolio/UAS/slides.html#a-attention",
+    "title": "Portfolio KIPP-2",
+    "section": "A — Attention",
+    "text": "A — Attention\nJawaban AI terlihat meyakinkan, tetapi apakah kita paham?\n\n\nMasalah sebenarnya\n\nKondisi probabilitas tertukar.\nBase rate diabaikan.\nFalse positive tidak diperhitungkan.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRisiko: pengguna menerima angka chatbot tanpa mampu menjelaskan atau memeriksa alasannya.\n\nMasalah yang dipilih C-L01 dekat dengan kehidupan. Misalnya, seseorang mendengar tes dapat mendeteksi 90 persen orang yang sakit. Ketika hasil tesnya positif, ia menyimpulkan peluang dirinya sakit juga 90 persen. Padahal itu dua pertanyaan yang berbeda. Kita perlu memperhitungkan prevalensi penyakit dan kemungkinan hasil positif palsu. Chatbot bisa saja memberi angka dengan percaya diri, tetapi pengguna belum tentu memahami apakah angka itu menjawab pertanyaan yang benar. Jadi, tantangannya bukan sekadar membuat AI menjawab, melainkan membantu mahasiswa berpikir dan menguji jawaban AI."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#i-interest",
+    "href": "portfolio/UAS/slides.html#i-interest",
+    "title": "Portfolio KIPP-2",
+    "section": "I — Interest",
+    "text": "I — Interest\nC-L01 menggabungkan belajar mandiri, tutor Socratic, dan pengujian\n\n\n\n\n\n\n\n\n\n\n\nKeputusan: pilih R3 — Knowledge → Skill → P-L01 → P-L02; tabel 2×2 tetap dikerjakan manual.\n\nC-L01 tidak langsung menyuruh mahasiswa bertanya kepada chatbot umum. Tim membandingkan tiga alternatif. R1 adalah belajar mandiri dengan membaca dan menghitung menggunakan tabel 2×2. R2 adalah bertanya langsung kepada chatbot umum; ini cepat, tetapi berisiko membuat pengguna hanya menerima jawaban. R3 menggabungkan materi, latihan manual, Socratic AI Tutor yang bertanya bertahap, dan pemeriksaan miskonsepsi. R3 dipilih karena AI mendampingi proses berpikir, bukan menggantikannya. Alurnya dimulai dari pre-test, memahami materi, membuat tabel 2×2, menggunakan tutor saat buntu, memeriksa pemahaman, lalu mengerjakan post-test tanpa AI."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#d-desire",
+    "href": "portfolio/UAS/slides.html#d-desire",
+    "title": "Portfolio KIPP-2",
+    "section": "D — Desire",
+    "text": "D — Desire\nUji awal menunjukkan skor naik, tetapi evaluasi jawaban AI masih lemah\n\n\n\n\nRata-rata skor\n\n\n3 → 7,5\n\n\ndari 10 poin\n\n\n\n\nNormalized gain\n\n\n0,64\n\n\n4 dari 4 peserta ≥ 0,5\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUji 6 Desember 2026 · 4 mahasiswa di luar Tim 01/02 · P-L01 v0.4 pada Gemini (web) · data C-L01, PR #61\n\nPada uji awal tanggal 6 Desember 2026, empat mahasiswa yang belum pernah belajar probstat mengikuti alur ini. Rata-rata skor mereka naik dari 3 menjadi 7,5 dari 10. Rata-rata normalized gain 0,64, dan seluruh peserta memiliki gain setidaknya 0,5. Pada soal transfer, rata-rata post-test 1,5 dari 2. Tetapi ada temuan penting: kemampuan mengenali kesalahan chatbot masih rendah. Rata-rata S4 hanya 0,75 dari 2, dan tidak ada peserta yang mendapat skor penuh. Artinya, peningkatan nilai belum berarti semua tujuan belajar tercapai. Sebenarnya waktu pilot Form A ke lima orang, soal S4 sudah terlihat paling membingungkan, tetapi belum sempat direvisi. Jumlah peserta juga masih kecil, jadi hasil ini harus dibaca sebagai bukti awal, bukan kesimpulan umum."
+  },
+  {
+    "objectID": "portfolio/UAS/slides.html#a-action",
+    "href": "portfolio/UAS/slides.html#a-action",
+    "title": "Portfolio KIPP-2",
+    "section": "A — Action",
+    "text": "A — Action\nJadikan hasil UAS sebagai sumber belajar yang terus diperbaiki\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nKontribusi bukan sekadar mengunggah file. Kontribusi berarti meninggalkan karya yang bisa digunakan dan dikembangkan orang lain.\n\n\n\n\nAjakan saya sederhana: jangan berhenti pada membaca artefak atau melihat hasilnya. Cobalah alur belajar C-L01, kerjakan soal tanpa AI, lalu periksa apakah kita benar-benar bisa menjelaskan alasan di balik jawaban. Bagi pengembang, temuan S4 menjadi prioritas revisi: latihan mengenali kesalahan chatbot perlu diberi waktu yang cukup dan diuji ulang. Peran saya sebagai Leader Tim 02 adalah memutuskan rute belajar bersama Rosianna dari Tim 01, menjadi penilai kedua jawaban peserta, memeriksa konsistensi angka, ikut menyusun Learning Path, dan mengoordinasikan review lintas tim. Harapannya, C-L01 tidak berhenti sebagai tugas UAS, tetapi menjadi sumber belajar yang dapat dipakai dan disempurnakan mahasiswa berikutnya. Terima kasih."
   }
 ]
