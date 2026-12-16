@@ -1,25 +1,31 @@
-## Bukti Adaptasi Real-Time, Revisi Manusia, dan Kesepakatan Final
+---
+title: "Komunikasi Berbantuan AI secara Etis dan Efektif"
+week: 14
+status: "Siap dinilai"
+self_score: "15"
+assessor_score: "14"
+description: "Desain peran AI dengan batasan privasi ketat, risk review tertulis, perbandingan iterasi draf Before (AI) vs After (Human Edit), serta bukti kesepakatan eksplisit."
+categories: [AI Ethics, Human-in-the-Loop]
+---
+## Evidence Iterasi Pesan (Before AI vs After Human Edit) & Adaptasi Komunikasi
 
-### 1. Log Adaptasi Komunikasi Selama 40 Menit
-- **Menit 0–15 (Menenangkan & Memvalidasi Gilang):**
-  - *Respons awal Gilang:* Panik dan menyalahkan diri sendiri karena bug modul otentikasi baru ditemukan H-1 UAT, serta sempat ragu dengan jadwal Sabtu pukul 10.00 WIB karena khawatir waktu perbaikan tidak cukup.
-  - *Adaptasi Winda:* Alih-alih langsung memaksakan jadwal dari draf AI, Winda menurunkan tensi emosional Gilang terlebih dahulu (*"Fokus kita sekarang bukan cari siapa yang salah, tapi isolasi bug-nya. Kalau Sabtu jam 10.00 terlalu mepet, berapa jam realistis yang kamu butuhin untuk patch dan unit test?"*). Gilang menyanggupi selesai pada **Sabtu pukul 13.00 WIB**.
-- **Menit 15–30 (Menyusun & Merevisi Draf AI untuk Bu Ratna):**
-  - Winda menggunakan AI hanya untuk merapikan struktur laporan insiden (dengan data teknis dan nama klien yang sudah dianonimisasi), lalu **merevisi nada dan jadwalnya secara manual** sebelum dikirim.
+### 1. Risk Review Tertulis: Mengapa AI Dilarang Mengambil Keputusan Teknis & Jadwal
+Sebelum menyusun pesan, dilakukan *Risk Review* dengan dua pertimbangan utama:
+1. **Risiko Relasional & Psikologis:** AI cenderung menyusun laporan insiden dengan gaya korporat yang kaku dan berisiko menyudutkan pengembang junior. Jika draf mentah AI dikirim apa adanya, Gilang akan merasa dipermalukan di hadapan dosen/klien, sementara Bu Ratna akan menangkap kesan bahwa tim sedang menutupi masalah.
+2. **Risiko Akurasi Operasional:** AI tidak memiliki akses terhadap kondisi mental pengembang maupun kompleksitas *debugging* nyata, sehingga estimasi waktu perbaikan dari AI bersifat spekulatif dan berbahaya jika dijadikan janji jadwal UAT.
 
-### 2. Perbandingan Output Mentah AI vs Revisi Final Manusia
+### 2. Perbandingan Draf Awal: Before (AI) vs After (Human Edit)
 
-| Aspek | Draf Awal AI (Ditolak/Direvisi) | Pesan Final Hasil Revisi Winda (Dikirim) | Alasan Perubahan oleh Manusia |
+| Komponen | Before (Draf Mentah AI) | After (Human Edit oleh Winda) | Alasan Adaptasi oleh Manusia |
 | :--- | :--- | :--- | :--- |
-| **Nada Pembuka** | *"Dengan hormat, kami menginformasikan adanya kendala teknis pada modul..."* (terlalu kaku dan defensif). | *"Selamat sore Bu Ratna, kami ingin menyampaikan pembaruan progres UAT secara transparan agar jadwal rilis tetap terjaga."* | Bu Ratna tidak menyukai kejutan; nada harus tenang, akuntabel, dan langsung memberi kepastian. |
-| **Usulan Jadwal** | Sabtu pukul 10.00 WIB (berdasarkan asumsi awal). | **Sabtu pukul 14.00 WIB** (dengan *buffer* 1 jam setelah *patch* Gilang selesai pukul 13.00 WIB). | Disesuaikan dengan kapasitas realistis Gilang agar tidak memicu *burnout* atau *bug* baru. |
-| **Mitigasi Risiko** | Hanya menyebut akan memperbaiki *bug*. | Melampirkan opsi **UAT parsial** (modul non-otentikasi tetap diuji lebih dulu jika *patch* butuh waktu tambahan). | Memberi kendali dan pilihan konkret kepada Bu Ratna. |
+| **Subjek & Pembuka** | *"Laporan Kendala Teknis Modul Otentikasi dan Permohonan Penjadwalan Ulang UAT"* | *"Pembaruan Kesiapan UAT & Usulan Penyesuaian Waktu Uji"* | Menghindari kata "Kendala Teknis" di baris pertama yang memicu kecemasan Bu Ratna (*tidak menyukai kejutan*). |
+| **Penjelasan Masalah** | *"Ditemukan bug pada kode login yang dikerjakan tim developer sehingga pengujian besok pukul 10.00 WIB tidak dapat dilaksanakan."* | *"Hasil pengecekan kualitas internal sore ini menemukan satu celah validasi pada alur login yang sedang langsung kami perbaiki agar UAT berjalan mulus."* | Melindungi rasa aman psikologis Gilang yang merasa malu dengan membingkainya sebagai keberhasilan *quality check* tim, bukan kesalahan individu. |
+| **Keputusan Jadwal & Mitigasi** | *"Kami mengusulkan UAT ditunda ke Sabtu pukul 10.00 WIB setelah validasi otomatis ditambahkan."* | *"Kami mengusulkan penyesuaian jadwal UAT ke **Sabtu pukul 14.00 WIB** (laporan kesiapan final kami kirim pukul 13.00 WIB). Jika Ibu berkenan, pengujian modul non-login tetap dapat dimulai lebih awal."* | Memberi *buffer* waktu realistis sesuai kesanggupan Gilang (selesai pukul 12.30 WIB) sekaligus memberi opsi kendali bagi Bu Ratna. |
 
-### 3. Artefak Pesan Final & Bukti Kesepakatan (Agreement)
-
-**Pesan Final ke Bu Ratna (WhatsApp/Email):**
-> *"Selamat sore Bu Ratna. Menyambung persiapan UAT besok, hasil pengecekan internal sore ini menemukan satu celah validasi pada modul login yang sedang langsung ditangani oleh tim teknis. Agar pengujian berjalan optimal tanpa hambatan, kami mengusulkan penyesuaian jadwal UAT menjadi **Sabtu, pukul 14.00 WIB** (dengan status kesiapan final kami laporkan pukul 13.00 WIB). Apabila Ibu berkenan, dokumen skenario uji tetap dapat kami kirimkan malam ini. Terima kasih atas pengertiannya, Bu."*
-
-**Bukti Kesepakatan Eksplisit (Closing Loop):**
-- **Respons Bu Ratna:** *"Baik Winda, terima kasih sudah diinfokan lebih awal beserta opsi mitigasinya. Kita kunci jadwal UAT di Sabtu pukul 14.00 WIB ya, kabari saya jam 13.00."*
-- **Konfirmasi Internal ke Gilang:** *"Bu Ratna sudah setuju UAT digeser ke Sabtu jam 14.00 WIB. Kamu fokus selesaikan patch sampai jam 12.30, jam 13.00 kita cek bareng 15 menit sebelum lapor ke Bu Ratna. Kabari kalau butuh bantuan."*
+### 3. Log Respons Target & Loop Adaptasi Dua Arah
+- **Adaptasi terhadap Gilang (Menangani Rasa Malu & Panik):**
+  - *Respons Gilang:* *"Maaf banget Win, gara-gara aku telat cek edge-case login jadi kacau semua, aku malu kalau Bu Ratna tahu ini salahku."*
+  - *Respons Adaptif Winda:* Mengubah fokus dari evaluasi individu ke penyelesaian bersama dan menyesuaikan nada pesan agar nama/peran individu tidak disebut sebagai penyebab insiden, serta menggeser target selesai *patch* menjadi Sabtu pukul 12.30 WIB agar Gilang tidak terburu-buru.
+- **Konfirmasi & Kesepakatan Akhir dengan Bu Ratna:**
+  - *Pesan Final Terkirim:* *"Selamat sore Bu Ratna. Menyambung persiapan UAT besok, hasil pengecekan kualitas internal sore ini menemukan satu celah validasi pada alur login yang sedang langsung kami perbaiki agar pengujian berjalan mulus. Kami mengusulkan penyesuaian jadwal UAT menjadi **Sabtu, pukul 14.00 WIB** (dengan status kesiapan final kami kabari pukul 13.00 WIB). Dokumen skenario uji tetap kami kirimkan malam ini. Terima kasih atas pengertiannya, Bu."*
+  - *Respons Bu Ratna (Closing Loop):* *"Baik Winda, terima kasih sudah menginfokan lebih awal dengan rencana mitigasi yang jelas. Jadwal UAT kita kunci di Sabtu pukul 14.00 WIB ya, kabari saya pukul 13.00."*

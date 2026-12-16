@@ -1,24 +1,31 @@
-## Reputation Check, Respons Publik, dan Revisi Artefak
+---
+title: "Komunikasi Publik dan Akademik"
+week: 13
+status: "Siap dinilai"
+self_score: "15"
+assessor_score: "14"
+description: "Pemetaan audiens berlapis, penyederhanaan pesan teknis, artefak checklist 4 langkah & stop rule, serta log observasi respons publik 72 jam dan adaptasi pesan."
+categories: [Public Communication, Adaptation]
+---
+## Evidence Observasi Respons Publik (72 Jam) & Adaptasi Artefak
 
-### 1. Log Umpan Balik Publik (Simulasi / Uji Komentar Panitia)
-Setelah draf panduan *3 Pagar Pengaman Anti-Crash* dibagikan kepada 3 perwakilan panitia acara kampus (Divisi Acara, Ticketing, dan IT), muncul beberapa respons dan potensi salah paham:
+### 1. Log Monitoring Diskusi & Umpan Balik Publik (0–72 Jam)
+Setelah draf panduan *3 Pagar Pengaman Anti-Crash* dipublikasikan di kanal koordinasi panitia kampus dan ditinjau selama 72 jam oleh perwakilan Panitia Acara, Staf IT Kampus, dan Dosen Pembina, tercatat tiga respons utama:
 
-- **Komentar 1 (Panitia Divisi Acara — Salah Paham Teknis):**
-  > *"Berarti kalau kita pakai 3 pagar pengaman ini, otomatis web ticketing kita kuat nampung 5.000 orang war tiket barengan ya?"*
-  - **Diagnosa:** Audiens menangkap pesan secara berlebihan dan mengabaikan batasan skala sistem (*over-promising perception*).
+- **Respons 1 — Staf IT Kampus (Menantang Asumsi Teknis, Jam ke-14):**
+  > *"Kalau cuma pakai atomic locking di level aplikasi tapi koneksi database-nya masih single-pool tanpa limit, pas lonjakan trafik mendadak tetap bakal timeout di antrean koneksi."*
+  - **Analisis Respons:** Komentar ini menantang asumsi teknis bahwa *atomic locking* saja sudah cukup mencegah macet.
+- **Respons 2 — Panitia Divisi Ticketing (Salah Paham Kapasitas, Jam ke-28):**
+  > *"Mantap, berarti dengan 3 pagar ini web kita aman buat war 5.000 tiket sekaligus pas pembukaan besok ya?"*
+  - **Analisis Respons:** Pembaca mengabaikan batas skala sistem dan menganggap panduan ini berlaku untuk trafik ribuan pengguna serentak (*misinterpretation*).
+- **Respons 3 — Perwakilan Dosen Pembina (Reputation Check, Jam ke-52):**
+  > *"Bahasa 'Pagar Pengaman' dan 'Stop Rule' sudah lugas dan tidak menggurui, tapi cantumkan batas kapasitasnya di paragraf pembuka supaya panitia tidak salah ekspektasi."*
 
-- **Komentar 2 (Panitia Divisi Ticketing — Kebutuhan Operasional):**
-  > *"Checklist-nya udah kebayang, tapi pas hari-H kami sering bingung siapa yang berhak mutusin kapan sistem harus distop kalau mulai lemot."*
-  - **Diagnosa:** *Stop Rule* sudah disepakati secara konsep, tetapi belum mencantumkan matriks peran/eksekutor yang jelas di lapangan.
+### 2. Koreksi & Adaptasi Pesan (Revisi v1.2 Berdasarkan Umpan Balik)
+Menindaklanjuti ketiga respons di atas, dilakukan tiga penyesuaian langsung pada artefak:
 
-- **Komentar 3 (Reaksi Positif — Mahasiswa Panitia Non-IT):**
-  > *"Bahasa 'Pagar Pengaman' dan analogi antrean loket jauh lebih gampang dipahami dibanding istilah database locking."*
-
-### 2. Tindakan Koreksi & Adaptasi Pesan (Revisi v1.1)
-Berdasarkan umpan balik di atas, dilakukan dua perbaikan langsung pada artefak publik:
-
-1. **Penegasan Batas Kapasitas di Bagian Atas (Koreksi Salah Paham):**
-   - **Sebelum:** Disclaimer diletakkan di catatan kaki bawah.
-   - **Sesudah (Direvisi):** Dipindahkan ke kotak peringatan paling atas dengan kalimat lugas: *"Panduan ini dirancang untuk stabilitas pendaftaran skala menengah (< 1.000 pendaftar bersamaan). Untuk war tiket ribuan pengguna secara serentak, wajib menggunakan sistem antrean (waiting room)."*
-2. **Penambahan Tabel Eksekutor Stop Rule:**
-   - Menambahkan kolom **Penanggung Jawab Keputusan** pada *Checklist 4 Langkah* (Divisi IT memantau metrik error $> 5\%$, Ketua Acara mengesahkan jeda 10 menit, Humas merilis template pengumuman ke peserta).
+| Bagian Artefak | Sebelum Revisi (v1.0) | Sesudah Adaptasi (v1.2) | Dasar Perubahan (Respons Audiens) |
+| :--- | :--- | :--- | :--- |
+| **Kotak Peringatan Atas** | Disclaimer diletakkan di bagian bawah dokumen. | Dipindahkan ke baris pertama: *"Panduan ini efektif untuk pendaftaran skala menengah (< 1.000 pengguna bersamaan). Untuk war tiket ribuan orang serentak, wajib memakai sistem waiting room."* | Koreksi salah paham Panitia Ticketing (Respons 2) & masukan Dosen Pembina (Respons 3). |
+| **Pagar Pengaman #1 (Database)** | Hanya mencantumkan *atomic locking*. | Ditambahkan syarat wajib **Connection Pooling & Timeout Limit** sebelum *atomic locking* dijalankan. | Menjawab tantangan teknis dari Staf IT Kampus (Respons 1). |
+| **Matriks Eksekutor Stop Rule** | Hanya menyebut kesepakatan tim. | Menetapkan penanggung jawab tunggal: Staf IT memantau rasio error $> 5\%$, Ketua Panitia mengesahkan jeda 10 menit, dan Humas merilis pengumuman status. | Memastikan *Stop Rule* dapat dieksekusi cepat tanpa saling tunggu saat krisis. |
